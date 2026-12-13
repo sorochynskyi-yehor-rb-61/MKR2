@@ -203,7 +203,8 @@ int main(void) {
     return 0;
 }
 
-<img width="500" height="247" alt="image" src="https://github.com/user-attachments/assets/4fffc205-08e5-4b37-9ef6-fb77689512fa" />
+<img width="517" height="236" alt="image" src="https://github.com/user-attachments/assets/723b60e7-8797-427e-a1ce-2c3e07dc53ed" />
+
 
 
 ```
