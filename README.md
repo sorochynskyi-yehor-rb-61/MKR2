@@ -208,7 +208,8 @@ int main(void) {
 
 
 ```
-<img width="1096" height="56" alt="image" src="https://github.com/user-attachments/assets/230fc578-a19a-429e-aca2-91d47619bb42" />
+<img width="505" height="248" alt="image" src="https://github.com/user-attachments/assets/4542da0b-659d-43c7-b3be-c2c8ada98398" />
+
 
 
 
