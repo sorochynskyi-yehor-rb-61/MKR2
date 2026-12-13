@@ -202,3 +202,35 @@ int main(void) {
 
     return 0;
 }
+<img width="515" height="294" alt="image" src="https://github.com/user-attachments/assets/c239a587-5a30-4591-b15c-bf16b9891f79" />
+## Завдання 11
+
+#include <stdio.h>
+
+int main(void) {
+    float a, b, c, max;
+
+    // Зчитуємо три дійсні числа типу float з консолі
+    printf("Введіть три числа типу float: ");
+    if (scanf("%f %f %f", &a, &b, &c) != 3) {
+        printf("Помилка вводу даних!\n");
+        return 1;
+    }
+// Припускаємо, що перше число найбільше
+    max = a;
+
+    // Порівнюємо поточний максимум із другим числом
+    if (b > max) {
+        max = b;
+    }
+
+    // Порівнюємо поточний максимум із третім числом
+    if (c > max) {
+        max = c;
+    }
+
+    // Виводимо найбільше значення
+    printf("Найбільше значення: %.2f\n", max);
+
+    return 0;
+}
